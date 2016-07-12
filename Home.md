@@ -1,1 +1,11 @@
-Welcome to the hovercraft-calculations wiki!
+OVERVIEW
+***
+
+TECHNOLOGIES USED
+***
+
+FILE STRUCTURE
+***
+
+HOW IT WORKS
+***
