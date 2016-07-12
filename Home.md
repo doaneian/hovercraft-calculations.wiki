@@ -12,11 +12,11 @@ TECHNOLOGIES USED
 
 FILE STRUCTURE
 ---
-`
-|
+```
+|  
 |- client
 
-`
+```
 
 
 CALCULATIONS EXPLANATION
