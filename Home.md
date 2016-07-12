@@ -1,11 +1,11 @@
 OVERVIEW
-***
+---
 
 TECHNOLOGIES USED
-***
+---
 
 FILE STRUCTURE
-***
+---
 
 HOW IT WORKS
-***
+---
