@@ -14,7 +14,23 @@ FILE STRUCTURE
 ---
 ```
 |  
-|- client
+|- assets                                    ;images and diagrams  
+|- client                                    ;client side code  
+|  |- config                                 ;configuration files  
+|  |  |- initial-state  
+|  |  |  |- initial-state.js                 ;defines the initial state  
+|  |  |- app-constants.js                    ;defines constants for use throughout the app 
+|  |- pages                                  ;front end pages  
+|  |  |- calculation                         ;calculation page  
+|  |  |  |- components  
+|  |  |  |  |- inputs                        ;inputs for calculations
+|  |  |  |  |  |- action-handlers  
+|  |  |  |  |  |  |- inputs.action-handler.js  
+|  |  |  |  |  |- actions  
+|  |  |  |  |  |  |- inputs.actions.js  
+|  |  |  |  |  |- reducers  
+|  |  |  |  |  |  |- calculations.reducer.js
+|  |  |  |  |  |  |- index.js
 
 ```
 
