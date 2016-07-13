@@ -19,27 +19,27 @@ FILE STRUCTURE
 |  |- config                                 ;configuration files  
 |  |  |- initial-state  
 |  |  |  |- initial-state.js                   ;defines the initial state  
-|  |  |- app-constants.js                      ;defines constants for use throughout the app 
+|  |  |- app-constants.js                      ;defines constants for use in the app
 |  |- pages                                    ;front end pages  
 |  |  |- calculation                           ;calculation page  
 |  |  |  |- components  
 |  |  |  |  |- inputs                          ;inputs for calculations
 |  |  |  |  |  |- action-handlers  
-|  |  |  |  |  |  |- inputs.action-handler.js  
+|  |  |  |  |  |  |- inputs.action-handler.js  ;action handlers for calculation inputs  
 |  |  |  |  |  |- actions  
-|  |  |  |  |  |  |- inputs.actions.js  
+|  |  |  |  |  |  |- inputs.actions.js        ;actions for calculation inputs  
 |  |  |  |  |  |- reducers  
-|  |  |  |  |  |  |- calculations.reducer.js
-|  |  |  |  |  |  |- index.js
+|  |  |  |  |  |  |- calculations.reducer.js  ;reducer for calculations
+|  |  |  |  |  |  |- index.js                 ;combines calculations reducers
 |  |  |  |  |  |- views  
-|  |  |  |  |  |  |- inputs.js  
-|  |  |  |  |  |  |- inputs.less  
+|  |  |  |  |  |  |- inputs.js                ;input component view  
+|  |  |  |  |  |  |- inputs.less              ;styles for input component  
 |  |  |  |  |- outputs  
-|  |  |  |  |  |- blower-chart.js  
-|  |  |  |  |  |- outputs.js
-|  |  |  |  |  |- outputs.less  
-|  |  |  |  |- calculations.js  
-|  |  |  |  |- calculations.less
+|  |  |  |  |  |- blower-chart.js             ;sets up the pressure vs volume chart  
+|  |  |  |  |  |- outputs.js                  ;outputs component view  
+|  |  |  |  |  |- outputs.less                ;outputs component view styles  
+|  |  |  |  |- calculations.js                ;calculations page view  
+|  |  |  |  |- calculations.less              ;calculations page styles  
 |  |  |  |  |- inputs.js
 |  |  |- calculations-explanation  
 |  |  |  |- calculations-explanation.js  
