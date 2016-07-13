@@ -13,9 +13,9 @@ TECHNOLOGIES USED
 FILE STRUCTURE
 ---
 ```
-.
-+--_assets                                    ;images and diagrams  
-+--_client                                    ;client side code  
+|  
+|- assets                                    ;images and diagrams  
+|- client                                    ;client side code  
 |  |- config                                 ;configuration files  
 |  |  |- initial-state  
 |  |  |  |- initial-state.js                 ;defines the initial state  
@@ -43,7 +43,29 @@ FILE STRUCTURE
 |  |  |  |  |- inputs.js
 |  |  |- calculations-explanation  
 |  |  |  |- calculations-explanation.js  
-|  |  |  |- 
+|  |  |  |- calculations-explanation.less  
+|  |  |- how-it-works
+|  |  |  |- how-it-works.js  
+|  |  |  |- how-it-works.less  
+|  |  |- main.js  
+|  |- utilities  
+|  |  |- calculations  
+|  |  |  |- area.js  
+|  |  |  |- flowrate.js  
+|  |  |  |- pressure.js  
+|  |  |  |- slope.js  
+|  |  |  |- velocity.js  
+|  |  |- conversions  
+|  |  |  |- angle.js  
+|  |  |  |- force.js
+|  |  |  |- length.js  
+|  |  |  |- pressure.conversion.js  
+|  |  |  |- weight.js  
+|- lib  
+|  |- main.js
+|  |- main.js.map
+|- prod
+|  |- main.js
 
 ```
 
