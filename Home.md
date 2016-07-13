@@ -66,7 +66,10 @@ FILE STRUCTURE
 |  |- main.js.map
 |- prod
 |  |- main.js
-
+|- index.html
+|- package.json
+|- README.md
+|- webpack.config.js
 ```
 
 
