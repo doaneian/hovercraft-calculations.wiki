@@ -42,8 +42,8 @@ FILE STRUCTURE
 |  |  |  |  |  |- blower-chart.js              ;sets up the pressure vs volume chart  
 |  |  |  |  |  |- outputs.js                   ;outputs component view  
 |  |  |  |  |  |- outputs.less                 ;outputs component view styles  
-|  |  |  |  |- calculations.js                 ;calculations page view  
-|  |  |  |  |- calculations.less               ;calculations page styles  
+|  |  |  |- calculations.js                    ;calculations page view  
+|  |  |  |- calculations.less                  ;calculations page styles  
 |  |  |- calculations-explanation              ;calculations explanation page  
 |  |  |  |- calculations-explanation.js  
 |  |  |  |- calculations-explanation.less  
