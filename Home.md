@@ -13,9 +13,9 @@ TECHNOLOGIES USED
 FILE STRUCTURE
 ---
 ```
-|  
-|- assets                                    ;images and diagrams  
-|- client                                    ;client side code  
++  
++-_assets                                    ;images and diagrams  
++-_client                                    ;client side code  
 |  |- config                                 ;configuration files  
 |  |  |- initial-state  
 |  |  |  |- initial-state.js                 ;defines the initial state  
