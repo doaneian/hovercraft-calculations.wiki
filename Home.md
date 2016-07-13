@@ -4,6 +4,10 @@ This project explains how to build a hovercraft.  The webpage defaults to the ho
 
 Currently this project is front end only.
 
+BACKGROUND
+---
+My dad and I built a hovercraft while I was in high school.  Our goals were for it to be rideable, actually hover (no special effects), and most importantly, be safe.  It took us several years to reach these goals, mainly because of all the things we had to learn along the way.  Initially we wanted to provide plans for our exact hovercraft, but we later decided it would be better to leave the design open ended.  Instead, we want to share the lessons that we learned that were crucial to getting the hovercraft to work, such as what are the fundamental principles for a hovercraft skirt design as well as the importance of achieving high efficiency on the drive system.  We also want to provide users with the ability to calculate what size blower they will need to get their design to work.
+
 TECHNOLOGIES USED
 ---
 - React/Redux
