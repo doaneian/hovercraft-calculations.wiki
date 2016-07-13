@@ -14,9 +14,9 @@ FILE STRUCTURE
 ---
 ```
 |  
-|- assets                                    ;images and diagrams  
-|- client                                    ;client side code  
-|  |- config                                 ;configuration files  
+|- assets                                      ;images and diagrams  
+|- client                                      ;client side code  
+|  |- config                                   ;configuration files  
 |  |  |- initial-state  
 |  |  |  |- initial-state.js                   ;defines the initial state  
 |  |  |- app-constants.js                      ;defines constants for use in the app
@@ -40,33 +40,32 @@ FILE STRUCTURE
 |  |  |  |  |  |- outputs.less                ;outputs component view styles  
 |  |  |  |  |- calculations.js                ;calculations page view  
 |  |  |  |  |- calculations.less              ;calculations page styles  
-|  |  |  |  |- inputs.js
-|  |  |- calculations-explanation  
+|  |  |- calculations-explanation             ;calculations explanation page  
 |  |  |  |- calculations-explanation.js  
 |  |  |  |- calculations-explanation.less  
-|  |  |- how-it-works
+|  |  |- how-it-works                         ;how it works page  
 |  |  |  |- how-it-works.js  
 |  |  |  |- how-it-works.less  
-|  |  |- main.js  
-|  |- utilities  
-|  |  |- calculations  
-|  |  |  |- area.js  
+|  |  |- main.js                              ;main component for other pages  
+|  |- utilities                               ;helper functions for rest of app
+|  |  |- calculations                         ;calculations for rest of app
+|  |  |  |- area.js                           ;calculate area and needed nozzle area  
 |  |  |  |- flowrate.js  
 |  |  |  |- pressure.js  
 |  |  |  |- slope.js  
-|  |  |  |- velocity.js  
-|  |  |- conversions  
+|  |  |  |- velocity.js                       ;calculates velocity given pressure
+|  |  |- conversions                          ;useful unit conversion functions  
 |  |  |  |- angle.js  
 |  |  |  |- force.js
 |  |  |  |- length.js  
 |  |  |  |- pressure.conversion.js  
 |  |  |  |- weight.js  
-|- lib  
+|- lib                                         ;build files from webpack
 |  |- main.js
 |  |- main.js.map
-|- prod
+|- prod                                        ;production files to deploy
 |  |- main.js
-|- index.html
+|- index.html  
 |- package.json
 |- README.md
 |- webpack.config.js
