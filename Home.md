@@ -60,10 +60,10 @@ FILE STRUCTURE
 |  |  |  |- length.js  
 |  |  |  |- pressure.conversion.js  
 |  |  |  |- weight.js  
-|- lib                                          ;build files from webpack
+|- lib                                         ;build files from webpack
 |  |- main.js
 |  |- main.js.map
-|- prod                                         ;production files to deploy
+|- prod                                        ;production files to deploy
 |  |- main.js
 |- index.html  
 |- package.json
