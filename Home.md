@@ -27,50 +27,49 @@ FILE STRUCTURE
 |  |  |  |  |  |- action-handlers  
 |  |  |  |  |  |  |- inputs.action-handler.js  ;action handlers for calculation inputs  
 |  |  |  |  |  |- actions  
-|  |  |  |  |  |  |- inputs.actions.js        ;actions for calculation inputs  
+|  |  |  |  |  |  |- inputs.actions.js         ;actions for calculation inputs  
 |  |  |  |  |  |- reducers  
-|  |  |  |  |  |  |- calculations.reducer.js  ;reducer for calculations
-|  |  |  |  |  |  |- index.js                 ;combines calculations reducers
+|  |  |  |  |  |  |- calculations.reducer.js   ;reducer for calculations
+|  |  |  |  |  |  |- index.js                  ;combines calculations reducers
 |  |  |  |  |  |- views  
-|  |  |  |  |  |  |- inputs.js                ;input component view  
-|  |  |  |  |  |  |- inputs.less              ;styles for input component  
+|  |  |  |  |  |  |- inputs.js                 ;input component view  
+|  |  |  |  |  |  |- inputs.less               ;styles for input component  
 |  |  |  |  |- outputs  
-|  |  |  |  |  |- blower-chart.js             ;sets up the pressure vs volume chart  
-|  |  |  |  |  |- outputs.js                  ;outputs component view  
-|  |  |  |  |  |- outputs.less                ;outputs component view styles  
-|  |  |  |  |- calculations.js                ;calculations page view  
-|  |  |  |  |- calculations.less              ;calculations page styles  
-|  |  |- calculations-explanation             ;calculations explanation page  
+|  |  |  |  |  |- blower-chart.js              ;sets up the pressure vs volume chart  
+|  |  |  |  |  |- outputs.js                   ;outputs component view  
+|  |  |  |  |  |- outputs.less                 ;outputs component view styles  
+|  |  |  |  |- calculations.js                 ;calculations page view  
+|  |  |  |  |- calculations.less               ;calculations page styles  
+|  |  |- calculations-explanation              ;calculations explanation page  
 |  |  |  |- calculations-explanation.js  
 |  |  |  |- calculations-explanation.less  
-|  |  |- how-it-works                         ;how it works page  
+|  |  |- how-it-works                          ;how it works page  
 |  |  |  |- how-it-works.js  
 |  |  |  |- how-it-works.less  
-|  |  |- main.js                              ;main component for other pages  
-|  |- utilities                               ;helper functions for rest of app
-|  |  |- calculations                         ;calculations for rest of app
-|  |  |  |- area.js                           ;calculate area and needed nozzle area  
-|  |  |  |- flowrate.js  
+|  |  |- main.js                               ;main component for other pages  
+|  |- utilities                                ;helper functions for rest of app
+|  |  |- calculations                          ;calculations for rest of app
+|  |  |  |- area.js                            ;calculate area and needed nozzle area  
+|  |  |  |- flowrate.js   
 |  |  |  |- pressure.js  
 |  |  |  |- slope.js  
-|  |  |  |- velocity.js                       ;calculates velocity given pressure
-|  |  |- conversions                          ;useful unit conversion functions  
+|  |  |  |- velocity.js                        ;calculates velocity given pressure
+|  |  |- conversions                           ;useful unit conversion functions  
 |  |  |  |- angle.js  
 |  |  |  |- force.js
 |  |  |  |- length.js  
 |  |  |  |- pressure.conversion.js  
 |  |  |  |- weight.js  
-|- lib                                         ;build files from webpack
+|- lib                                          ;build files from webpack
 |  |- main.js
 |  |- main.js.map
-|- prod                                        ;production files to deploy
+|- prod                                         ;production files to deploy
 |  |- main.js
 |- index.html  
 |- package.json
 |- README.md
 |- webpack.config.js
 ```
-
 
 CALCULATIONS EXPLANATION
 ---
