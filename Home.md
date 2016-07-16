@@ -75,5 +75,6 @@ FILE STRUCTURE
 |- webpack.config.js
 ```
 
-CALCULATIONS EXPLANATION
+TESTING
 ---
+Mocha is used for testing.  Unit tests are named after the file they are testing (ex. length.spec.js).  The npm test script runs mocha with the option to look for any file that ends in .spec.js.  The test file should appear in the same location as the file it is testing.
